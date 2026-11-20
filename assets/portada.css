@@ -3,7 +3,7 @@
 /* Cabecera de la portada */
 .home-hero{position:relative;overflow:hidden;padding:72px 0 60px}
 .home-hero::before{content:"";position:absolute;inset:-30% -10% auto;height:640px;background:radial-gradient(closest-side,rgba(139,125,255,.22),transparent),radial-gradient(closest-side at 72% 38%,rgba(62,230,200,.16),transparent);pointer-events:none}
-.home-hero .wrap{position:relative;display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+.home-hero .wrap{position:relative;display:grid;grid-template-columns:1.12fr .88fr;gap:0 48px;align-items:center}
 .home-hero h1{font-size:clamp(34px,4.1vw,50px);margin:0 0 18px;text-wrap:balance}
 .home-hero .lead{max-width:540px;margin:0 0 30px;text-wrap:pretty}
 .home-dl{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
@@ -13,6 +13,18 @@
 .home-dl .wip-note{margin:2px 0 0}
 .home-hero .fine{margin:18px 0 0}
 @media (max-width:920px){.home-hero .wrap{grid-template-columns:1fr;gap:40px}.home-hero{padding:48px 0 44px}}
+
+/* Logo 3D en movimiento (decorativo): encima de la ilustración en ordenador y encima del título en móvil. El vídeo lo pone
+   assets/logo-3d/logo-3d.js; sin guion o con «reducir movimiento» se ve el póster quieto. Tamaño fijo: no mueve la página al cargar. */
+.home-txt{grid-column:1;grid-row:1/span 2}
+.home-app{grid-column:2;grid-row:2}
+.home-logo{grid-column:2;grid-row:1;justify-self:center;width:200px;aspect-ratio:1;margin:-40px 0 -12px;pointer-events:none;animation:logo-flota 7s ease-in-out infinite;filter:drop-shadow(0 18px 40px rgba(124,92,255,.35))}
+.home-logo video{width:100%;height:100%;object-fit:contain;display:block}
+.home-logo.con-mp4{animation:none;filter:none}
+.home-logo video.mp4{mix-blend-mode:lighten;animation:logo-flota 7s ease-in-out infinite}
+@keyframes logo-flota{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-14px) rotate(2deg)}}
+@media (max-width:920px){.home-txt,.home-app,.home-logo{grid-column:auto;grid-row:auto}.home-logo{width:150px;margin:-28px 0 -46px}}
+@media (prefers-reduced-motion:reduce){.home-logo,.home-logo video.mp4{animation:none}}
 
 /* Ilustración de la app (HTML y CSS propios, con la streamer de ejemplo «Marta»; no es una captura) */
 .home-app{margin:0;position:relative;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 40px 80px -40px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.02) inset;overflow:hidden;color:var(--soft);font-size:13.5px;line-height:1.4}
