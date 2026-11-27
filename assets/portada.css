@@ -15,7 +15,7 @@
 @media (max-width:920px){.home-hero .wrap{grid-template-columns:1fr;gap:40px}.home-hero{padding:48px 0 44px}}
 
 /* Ilustración de la app (HTML y CSS propios, con la streamer de ejemplo «Marta»; no es una captura) */
-.home-app{margin:0;position:relative;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:20px;box-shadow:0 40px 80px -40px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.02) inset;overflow:hidden;color:var(--soft);font-size:13.5px;line-height:1.4}
+.home-app{margin:0;position:relative;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 40px 80px -40px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.02) inset;overflow:hidden;color:var(--soft);font-size:13.5px;line-height:1.4}
 .home-app::after{content:"";position:absolute;inset:auto -20% -40% -20%;height:60%;background:radial-gradient(closest-side,rgba(139,125,255,.18),transparent);pointer-events:none}
 .app-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);background:rgba(0,0,0,.16)}
 .app-bar i{width:10px;height:10px;border-radius:50%;background:#2b3650}

@@ -11,7 +11,7 @@
 
 /* Cuadrícula de grupos */
 .fx-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:40px 0 0;padding:0;list-style:none}
-.fx-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.fx-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
 .fx-card .fx-img{display:block;background:#0b0f17;border-bottom:1px solid var(--line)}
 .fx-card img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
 .fx-body{display:flex;flex-direction:column;flex:1;padding:20px 22px 22px}
@@ -23,7 +23,7 @@
 .fx-more a:hover,.fx-more a:focus-visible{text-decoration:underline}
 
 /* Cierre */
-.fx-end{margin-top:48px;padding:30px 30px 32px;background:var(--card);border:1px solid var(--line);border-radius:20px}
+.fx-end{margin-top:48px;padding:30px 30px 32px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius)}
 .fx-end h2{margin:0 0 8px;font-size:clamp(22px,2.6vw,28px)}
 .fx-end p{margin:0 0 4px;color:var(--soft)}
 .fx-end .fx-dl{margin-top:18px}
