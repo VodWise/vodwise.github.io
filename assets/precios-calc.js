@@ -93,7 +93,7 @@
   // Mensaje junto a cada campo (se crea aquí para no repetirlo en las tres páginas).
   const aviso = (campo, id) => {
     const el = document.createElement('span');
-    el.className = 'calc-err'; el.id = id; el.hidden = true;
+    el.className = 'calc-err'; el.id = id; el.hidden = true; el.setAttribute('role', 'alert');
     campo.parentNode.appendChild(el);
     return el;
   };
@@ -127,7 +127,8 @@
     const h = Math.min(MAX_HORAS, crudas);
     const n = en.num;
     if (eh.pasa) {
-      const por = Math.round((crudas / n) * 10) / 10;
+      // Siempre un valor que el propio campo acepta: de media en media hora, entre 1 y 24 (se sube, no se baja, para no quedarse corto).
+      const por = Math.min(MAX_HORAS, Math.max(1, Math.ceil((crudas / n) * 2) / 2));
       salida.innerHTML = '<span class="calc-warn">' + rellenar(t.cap, { r: fmt(crudas), n: fmt(n), s: fmt(por) }) + '</span>';
       return;
     }
