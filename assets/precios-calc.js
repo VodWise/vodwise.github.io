@@ -26,6 +26,7 @@
       warn: 'Vas justo para este plan: si te quedas sin créditos puedes recargar o pasar al siguiente.',
       rest: 'En Ligera y Estándar los créditos que sobran no pasan al mes siguiente.',
       cap: 'Las horas son por cada directo (24 como mucho). Si son {r} h al mes en {n} directos, pon {s} h por directo.',
+      capN: 'Las horas son por cada directo (24 como mucho). {r} h al mes no llegan con {n} directos: harían falta al menos {m} directos.',
       errH: 'Pon las horas de cada directo entre 1 y 24, de media en media hora (por ejemplo 2 o 2,5).',
       errN: 'Pon un número entero de directos al mes, entre 1 y 62.',
     },
@@ -37,6 +38,7 @@
       warn: 'You\'re cutting it close for this plan: if you run out of credits you can top up or move up to the next plan.',
       rest: 'On Light and Standard, unused credits do not carry over to the next month.',
       cap: 'Hours are per stream (24 at most). If that\'s {r} h a month in {n} streams, enter {s} h per stream.',
+      capN: 'Hours are per stream (24 at most). {r} h a month is not reachable with {n} streams: you would need at least {m} streams.',
       errH: 'Enter the hours of each stream between 1 and 24, in steps of half an hour (for example 2 or 2.5).',
       errN: 'Enter a whole number of streams per month, between 1 and 62.',
     },
@@ -48,6 +50,7 @@
       warn: 'Você está no limite deste plano: se ficar sem créditos, pode recarregar ou passar para o próximo.',
       rest: 'No Leve e no Padrão, os créditos que sobram não passam para o mês seguinte.',
       cap: 'As horas são por live (no máximo 24). Se forem {r} h por mês em {n} lives, informe {s} h por live.',
+      capN: 'As horas são por live (no máximo 24). {r} h por mês não cabem em {n} lives: seriam necessárias pelo menos {m} lives.',
       errH: 'Informe as horas de cada live entre 1 e 24, de meia em meia hora (por exemplo 2 ou 2,5).',
       errN: 'Informe um número inteiro de lives por mês, entre 1 e 62.',
     },
@@ -94,7 +97,12 @@
   const aviso = (campo, id) => {
     const el = document.createElement('span');
     el.className = 'calc-err'; el.id = id; el.hidden = true; el.setAttribute('role', 'alert');
-    campo.parentNode.appendChild(el);
+    // Fuera del <label> (para que no entre en el nombre del campo) pero justo debajo, en la misma columna.
+    const label = campo.closest('label') || campo;
+    const col = document.createElement('div');
+    col.className = 'calc-campo';
+    label.parentNode.insertBefore(col, label);
+    col.appendChild(label); col.appendChild(el);
     return el;
   };
   const errHoras = aviso(horas, 'calc-h-err');
@@ -111,7 +119,10 @@
     return v.valid && Number.isFinite(num) ? { num } : { mal: true };
   };
   const marcar = (campo, el, texto, mal) => {
-    el.hidden = !mal; el.textContent = mal ? texto : '';
+    el.hidden = !mal;
+    // Solo si el mensaje cambia: role=alert lo vuelve a leer cada vez que se reescribe el texto.
+    const nuevo = mal ? texto : '';
+    if (el.textContent !== nuevo) el.textContent = nuevo;
     if (mal) { campo.setAttribute('aria-invalid', 'true'); campo.setAttribute('aria-describedby', el.id); }
     else { campo.removeAttribute('aria-invalid'); campo.removeAttribute('aria-describedby'); }
   };
@@ -128,8 +139,11 @@
     const n = en.num;
     if (eh.pasa) {
       // Siempre un valor que el propio campo acepta: de media en media hora, entre 1 y 24 (se sube, no se baja, para no quedarse corto).
-      const por = Math.min(MAX_HORAS, Math.max(1, Math.ceil((crudas / n) * 2) / 2));
-      salida.innerHTML = '<span class="calc-warn">' + rellenar(t.cap, { r: fmt(crudas), n: fmt(n), s: fmt(por) }) + '</span>';
+      const ideal = Math.max(1, Math.ceil((crudas / n) * 2) / 2);
+      const msg = ideal > MAX_HORAS
+        ? rellenar(t.capN, { r: fmt(crudas), n: fmt(n), m: fmt(Math.ceil(crudas / MAX_HORAS)) })
+        : rellenar(t.cap, { r: fmt(crudas), n: fmt(n), s: fmt(ideal) });
+      salida.innerHTML = '<span class="calc-warn">' + msg + '</span>';
       return;
     }
 
