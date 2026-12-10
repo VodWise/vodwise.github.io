@@ -26,6 +26,8 @@
       warn: 'Vas justo para este plan: si te quedas sin créditos puedes recargar o pasar al siguiente.',
       rest: 'En Ligera y Estándar los créditos que sobran no pasan al mes siguiente.',
       cap: 'Las horas son por cada directo (24 como mucho). Si son {r} h al mes en {n} directos, pon {s} h por directo.',
+      errH: 'Pon las horas de cada directo entre 1 y 24, de media en media hora (por ejemplo 2 o 2,5).',
+      errN: 'Pon un número entero de directos al mes, entre 1 y 62.',
     },
     en: {
       loc: 'en-GB', moneda: '€{v}', planes: ['Light', 'Standard', 'Premium', 'Studio'],
@@ -35,6 +37,8 @@
       warn: 'You\'re cutting it close for this plan: if you run out of credits you can top up or move up to the next plan.',
       rest: 'On Light and Standard, unused credits do not carry over to the next month.',
       cap: 'Hours are per stream (24 at most). If that\'s {r} h a month in {n} streams, enter {s} h per stream.',
+      errH: 'Enter the hours of each stream between 1 and 24, in steps of half an hour (for example 2 or 2.5).',
+      errN: 'Enter a whole number of streams per month, between 1 and 62.',
     },
     pt: {
       loc: 'pt-BR', moneda: '€ {v}', planes: ['Leve', 'Padrão', 'Premium', 'Estúdio'],
@@ -44,6 +48,8 @@
       warn: 'Você está no limite deste plano: se ficar sem créditos, pode recarregar ou passar para o próximo.',
       rest: 'No Leve e no Padrão, os créditos que sobram não passam para o mês seguinte.',
       cap: 'As horas são por live (no máximo 24). Se forem {r} h por mês em {n} lives, informe {s} h por live.',
+      errH: 'Informe as horas de cada live entre 1 e 24, de meia em meia hora (por exemplo 2 ou 2,5).',
+      errN: 'Informe um número inteiro de lives por mês, entre 1 e 62.',
     },
   };
 
@@ -84,16 +90,47 @@
     return CALIDAD[sel && sel.value] || CALIDAD.b;
   };
 
+  // Mensaje junto a cada campo (se crea aquí para no repetirlo en las tres páginas).
+  const aviso = (campo, id) => {
+    const el = document.createElement('span');
+    el.className = 'calc-err'; el.id = id; el.hidden = true;
+    campo.parentNode.appendChild(el);
+    return el;
+  };
+  const errHoras = aviso(horas, 'calc-h-err');
+  const errDirectos = aviso(directos, 'calc-n-err');
+
+  // Valor válido según el propio campo (min, step y número bien escrito). Vacío: no hay nada que valorar ni que avisar.
+  // En las horas, pasarse de 24 no es un error: se explica con «cap» (horas al mes repartidas en directos).
+  const estado = (campo, esHoras) => {
+    const v = campo.validity;
+    if (!v.badInput && campo.value === '') return { vacio: true };
+    const num = campo.valueAsNumber;
+    const pasa = !!v.rangeOverflow && esHoras && !v.badInput && !v.stepMismatch && Number.isFinite(num);
+    if (pasa) return { num, pasa: true };
+    return v.valid && Number.isFinite(num) ? { num } : { mal: true };
+  };
+  const marcar = (campo, el, texto, mal) => {
+    el.hidden = !mal; el.textContent = mal ? texto : '';
+    if (mal) { campo.setAttribute('aria-invalid', 'true'); campo.setAttribute('aria-describedby', el.id); }
+    else { campo.removeAttribute('aria-invalid'); campo.removeAttribute('aria-describedby'); }
+  };
+
   const calcular = () => {
-    const crudas = Math.max(0, parseFloat(horas.value) || 0);
+    const eh = estado(horas, true);
+    const en = estado(directos, false);
+    marcar(horas, errHoras, t.errH, !!eh.mal);
+    marcar(directos, errDirectos, t.errN, !!en.mal);
+    // Mientras un valor no sea válido no se recomienda ningún plan (ni se recorta ni se redondea en silencio).
+    if (eh.mal || en.mal || eh.vacio || en.vacio) { salida.innerHTML = ''; return; }
+    const crudas = eh.num;
     const h = Math.min(MAX_HORAS, crudas);
-    const n = Math.min(MAX_DIRECTOS, Math.max(0, parseInt(directos.value, 10) || 0));
-    if (crudas > MAX_HORAS) {
-      const por = Math.round((crudas / (n || 1)) * 10) / 10;
-      salida.innerHTML = '<span class="calc-warn">' + rellenar(t.cap, { r: fmt(crudas), n: fmt(n || 1), s: fmt(por) }) + '</span>';
+    const n = en.num;
+    if (eh.pasa) {
+      const por = Math.round((crudas / n) * 10) / 10;
+      salida.innerHTML = '<span class="calc-warn">' + rellenar(t.cap, { r: fmt(crudas), n: fmt(n), s: fmt(por) }) + '</span>';
       return;
     }
-    if (!(h > 0 && n > 0)) { salida.innerHTML = ''; return; }
 
     const [a, b] = calidad();
     const porDirecto = Math.ceil(+(a * h + b).toFixed(6));

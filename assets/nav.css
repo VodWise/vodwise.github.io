@@ -2,6 +2,9 @@
    Lo enlaza y lo rellena scripts/web/nav.mjs; no se edita el menú a mano. */
 .menu a[aria-current="page"]{color:var(--text);box-shadow:0 2px 0 var(--a1);padding-bottom:3px}
 .menu .btn[aria-current="page"]{box-shadow:none;padding-bottom:0}
+/* «Descargar» (botón relleno): el texto oscuro de .btn-primary pierde contra «.menu a» si no se repite aquí (reposo, hover, foco y página activa). */
+.menu a.btn-primary,.menu a.btn-primary:hover,.menu a.btn-primary:focus-visible,.menu a.btn-primary[aria-current="page"]{color:#0b0f17}
+.menu a.btn-primary:focus-visible{outline:2px solid var(--text);outline-offset:3px}
 .menu-m{display:none;position:relative}
 .menu-m summary{list-style:none;cursor:pointer;width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--line);border-radius:var(--vw-r-ctl);background:rgba(255,255,255,.02)}
 .menu-m summary::-webkit-details-marker{display:none}
