@@ -5,20 +5,26 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-hashes' 'sha256-sT0CMEn6HNO6l4QB8iktLc9YOxKk2iWkcoaYx9yAYPA=' 'sha256-JZOPkz2v+7VKbsqQgyWHBoKtnxd7DcdzCPwatkV9ZkI=' 'sha256-bEGJjLRfkOU98uRaqMnKlJMX0drq4qpkBADNTQ0Je9s=' 'sha256-/3kWSXHts8LrwfemLzY9W0tOv5I4eLIhrf0pT8cU0WI='; img-src 'self'; base-uri 'none'; form-action 'none'; media-src 'self'; connect-src https://cloud.vodwise.com">
 <meta name="referrer" content="same-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clips automáticos de Twitch y Kick: cómo sacarlos de tus directos · Vodwise</title>
-<meta name="description" content="Cómo sacar clips de tus directos de Twitch y Kick sin pasar horas editando: a mano, con una herramienta web de IA o con una app en tu PC, y cómo llevarlos a vertical.">
+<title>Clips automáticos de Twitch y Kick: cómo sacarlos</title>
+<meta name="description" content="Tres formas de sacar clips de tus directos de Twitch y Kick (a mano, con IA web o en tu PC), qué es Auto Clips de Twitch y cómo pasarlos a vertical.">
 <meta name="theme-color" content="#0b0f17">
-<link rel="icon" href="../../assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../assets/logo.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
 <link rel="canonical" href="https://vodwise.com/guias/clips-automaticos-twitch-kick/">
 <link rel="alternate" hreflang="es" href="https://vodwise.com/guias/clips-automaticos-twitch-kick/">
+<link rel="alternate" hreflang="en" href="https://vodwise.com/en/guides/automatic-twitch-kick-clips/">
+<link rel="alternate" hreflang="pt-BR" href="https://vodwise.com/pt/guias/cortes-automaticos-twitch-kick/">
 <link rel="alternate" hreflang="x-default" href="https://vodwise.com/guias/clips-automaticos-twitch-kick/">
-<meta property="og:title" content="Clips automáticos de Twitch y Kick: cómo sacarlos de tus directos · Vodwise">
-<meta property="og:description" content="Cómo sacar clips de tus directos de Twitch y Kick sin pasar horas editando: a mano, con una herramienta web de IA o con una app en tu PC, y cómo llevarlos a vertical.">
+<meta property="og:title" content="Clips automáticos de Twitch y Kick: cómo sacarlos">
+<meta property="og:description" content="Tres formas de sacar clips de tus directos de Twitch y Kick (a mano, con IA web o en tu PC), qué es Auto Clips de Twitch y cómo pasarlos a vertical.">
 <meta property="og:type" content="article">
+<meta property="og:site_name" content="Vodwise">
 <meta property="og:url" content="https://vodwise.com/guias/clips-automaticos-twitch-kick/">
 <meta property="og:image" content="https://vodwise.com/assets/og/clips-twitch.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Clips automáticos de Twitch y Kick: cómo sacarlos de tus directos">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../assets/styles.css">
@@ -31,21 +37,34 @@
   "@graph": [
     {
       "@type": "Article",
+      "@id": "https://vodwise.com/guias/clips-automaticos-twitch-kick/#article",
       "headline": "Clips automáticos de Twitch y Kick: cómo sacarlos de tus directos",
+      "description": "Tres formas de sacar clips de tus directos de Twitch y Kick (a mano, con IA web o en tu PC), qué es Auto Clips de Twitch y cómo pasarlos a vertical.",
       "inLanguage": "es",
       "datePublished": "2026-11-09",
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-13",
       "mainEntityOfPage": "https://vodwise.com/guias/clips-automaticos-twitch-kick/",
       "image": "https://vodwise.com/assets/og/clips-twitch.jpg",
       "author": {
         "@type": "Organization",
+        "@id": "https://vodwise.com/#organization",
         "name": "Vodwise",
-        "url": "https://vodwise.com/"
+        "url": "https://vodwise.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://vodwise.com/assets/logo-512.png",
+          "width": 512,
+          "height": 512
+        }
       },
       "publisher": {
-        "@type": "Organization",
-        "name": "Vodwise"
-      }
+        "@id": "https://vodwise.com/#organization"
+      },
+      "citation": [
+        "https://help.twitch.tv/s/article/auto-clips?language=en_US",
+        "https://help.twitch.tv/s/article/how-to-use-clips?language=en_US",
+        "https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick"
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -65,7 +84,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Clips automáticos de Twitch y Kick",
+          "name": "Clips automáticos",
           "item": "https://vodwise.com/guias/clips-automaticos-twitch-kick/"
         }
       ]
@@ -83,8 +102,8 @@
       <a class="hide-sm" href="../../funciones.html">Funciones</a>
       <a class="hide-sm" href="../../precios.html">Precios</a>
       <a class="hide-sm" href="../../ayuda.html">Ayuda</a>
-      <a class="lang-switch" href="../../en/" hreflang="en" lang="en">EN</a>
-      <a class="lang-switch" href="../../pt/" hreflang="pt-BR" lang="pt-BR">PT</a>
+      <a class="lang-switch" href="../../en/guides/automatic-twitch-kick-clips/" hreflang="en" lang="en">EN</a>
+      <a class="lang-switch" href="../../pt/guias/cortes-automaticos-twitch-kick/" hreflang="pt-BR" lang="pt-BR">PT</a>
       <a class="btn btn-ghost btn-sm entrar" href="/cuenta">Entrar</a>
       <a class="btn btn-primary btn-sm descargar" href="../../descargar.html">Descargar</a>
       <details class="menu-m">
@@ -94,8 +113,8 @@
           <a href="../../precios.html">Precios</a>
           <a href="../../ayuda.html">Ayuda</a>
           <a href="/cuenta">Entrar</a>
-          <a class="menu-m-idioma" href="../../en/" hreflang="en" lang="en">English</a>
-          <a class="menu-m-idioma" href="../../pt/" hreflang="pt-BR" lang="pt-BR">Português</a>
+          <a class="menu-m-idioma" href="../../en/guides/automatic-twitch-kick-clips/" hreflang="en" lang="en">English</a>
+          <a class="menu-m-idioma" href="../../pt/guias/cortes-automaticos-twitch-kick/" hreflang="pt-BR" lang="pt-BR">Português</a>
         </div>
       </details>
     </nav>
@@ -103,51 +122,72 @@
 </header>
 
 <main class="article">
-  <nav class="crumbs" aria-label="Ruta"><a href="../../">Vodwise</a> › <a href="../">Guías</a> › Clips automáticos de Twitch y Kick</nav>
+  <nav class="crumbs" aria-label="Ruta"><a href="../../">Vodwise</a> › <a href="../">Guías</a> › Clips automáticos</nav>
   <h1>Clips automáticos de Twitch y Kick: cómo sacarlos de tus directos</h1>
-  <p class="meta">Guía · actualizada el 9 de noviembre de 2026</p>
-  <p class="lead">Después de un directo de varias horas, lo que se comparte son dos o tres momentos. Encontrarlos a mano es lo que se come las tardes. Aquí tienes tres caminos para sacar clips de Twitch y de Kick y qué cuidar para que salgan bien.</p>
+  <p class="meta">Guía · actualizada el <time datetime="2026-12-13">13 de diciembre de 2026</time></p>
+  <p class="lead">Tras un directo de varias horas, solo se comparten dos o tres momentos, y encontrarlos a mano se come la tarde. Aquí tienes tres caminos para sacar clips de Twitch y de Kick.</p>
+  <div class="corto"><strong>En corto</strong><p>Hay tres caminos para sacar clips de un directo de Twitch o Kick: a mano con el botón de clip (gratis; hasta 60 segundos en Twitch y de 10 a 180 en Kick), con una herramienta web de IA que propone momentos, o con una app en tu PC. Twitch prueba además «Auto Clips», una alpha limitada a canales en inglés que Twitch elige.</p></div>
+  <div class="toc">
+    <strong>En esta guía</strong>
+    <ol>
+      <li><a href="#grabar">Guarda el directo</a></li>
+      <li><a href="#caminos">Tres formas de sacar los clips</a></li>
+      <li><a href="#twitch-auto">Los clips automáticos de Twitch</a></li>
+      <li><a href="#buenos">Qué hace bueno a un clip</a></li>
+      <li><a href="#vertical">Llévalos a vertical</a></li>
+      <li><a href="#faq">Preguntas frecuentes</a></li>
+    </ol>
+  </div>
 
-  <h2 id="grabar">1. Guarda el directo</h2>
-  <p>Un clip sale de un vídeo, así que primero hay que tenerlo. Tienes dos fuentes:</p>
-  <ul>
-    <li><strong>El directo guardado en tu canal.</strong> Twitch y Kick lo guardan un tiempo limitado: no lo dejes para mucho después.</li>
-    <li><strong>Tu grabación de OBS.</strong> Tiene mejor calidad y dura lo que tú quieras. En el modo de salida Avanzado (Ajustes › Salida › Grabación) puedes grabar micrófono y juego en pistas de audio separadas y ajustar cada una por su lado.</li>
-  </ul>
-
-  <h2 id="caminos">2. Tres formas de sacar los clips</h2>
-  <ul>
-    <li><strong>A mano.</strong> El botón de clip de la plataforma durante el directo, o un editor después. Es gratis y mandas tú, pero lleva tiempo.</li>
-    <li><strong>Con una herramienta web de IA.</strong> Conectas tu canal o pegas un enlace y propone clips (Eklipse, StreamLadder u Opus Clip, por ejemplo). Es cómodo, pero revisa cada clip. Las comparamos en <a href="../../alternativas/">Alternativas</a>.</li>
-    <li><strong>Con una app en tu PC.</strong> Monta tu grabación en tu propio PC, sin pasar por una web de edición. Es el camino que sigue Vodwise.</li>
-  </ul>
-
-  <h2 id="buenos">3. Qué hace bueno a un clip</h2>
-  <ul>
-    <li>Lo interesante pasa en los dos primeros segundos.</li>
-    <li>Un solo momento, con su principio y su final.</li>
-    <li>Subtítulos: mucha gente lo ve sin sonido.</li>
-    <li>Un título que diga qué pasa.</li>
-    <li>Míralo entero antes de publicarlo: la IA también se equivoca.</li>
-  </ul>
-
-  <h2 id="vertical">4. Llévalos a vertical</h2>
-  <p>Shorts, TikTok y Reels piden formato 9:16. Cómo se compone, en <a href="../directo-horizontal-a-vertical/">de horizontal a vertical y Shorts</a>.</p>
-
-  <h2 id="tiktok">TikTok</h2>
-  <p>Guarda el clip vertical y súbelo tú desde la app de TikTok. Publicar en TikTok desde Vodwise: <span class="wip wip-sm">En construcción</span></p>
+<h2 id="grabar">Guarda el directo</h2>
+<p>Un clip sale de un vídeo, así que primero hay que tenerlo. Tienes dos fuentes:</p>
+<ul><li><strong>El directo guardado en tu canal.</strong> Cada plataforma lo guarda un tiempo limitado: mira cuánto y no lo dejes para mucho después.</li>
+<li><strong>Tu grabación de OBS.</strong> La conservas tú todo el tiempo que quieras. En el modo de salida Avanzado (Ajustes › Salida) puedes elegir qué pistas de audio se graban.</li></ul>
+<h2 id="caminos">Tres formas de sacar los clips</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Camino</th><th scope="col">Quién elige los momentos</th><th scope="col">Dónde se hace</th><th scope="col">Cuidado con</th></tr></thead><tbody>
+<tr><th scope="row">A mano</th><td>Tú</td><td>Botón de clip de la plataforma durante el directo, o un editor después</td><td>Es gratis, pero lleva tiempo. Un clip de Twitch dura hasta 60 s y uno de Kick, de 10 a 180 s.</td></tr>
+<tr><th scope="row">Herramienta web de IA</th><td>La IA propone, tú eliges</td><td>En una web: conectas tu canal o pegas un enlace (Eklipse, StreamLadder u Opus Clip, por ejemplo)</td><td>Mira en su web el plan gratis y si acepta Kick. Revisa cada clip.</td></tr>
+<tr><th scope="row">App en tu PC</th><td>La IA propone sobre tu grabación, tú apruebas</td><td>En tu PC, con la grabación de OBS</td><td>Necesita Windows y la grabación guardada. Es el camino que sigue Vodwise.</td></tr>
+</tbody></table></div>
+<p>Las herramientas web las comparamos en <a href="../../alternativas/">Alternativas</a>. Para el clip manual de Kick: <a href="../sacar-clips-de-kick/">cómo sacar clips de Kick</a>.</p>
+<h2 id="twitch-auto">Los clips automáticos de Twitch</h2>
+<p>Twitch tiene «Auto Clips», que crea y publica clips por ti. Hoy es una <strong>alpha limitada</strong>: la ayuda de Twitch pide canal en inglés y tener activados «Guardar emisiones pasadas», «Publicar siempre los VOD», los clips y Auto Clips. Pides entrar desde Ajustes de clips y, si te aceptan, te avisan por correo.</p>
+<ul><li>También clipea por voz: dices «Twitch, Clip That» y guarda los 60 segundos anteriores.</li>
+<li>Suelen verse unos 30 minutos después de acabar el directo. Los subtítulos vienen activados por defecto y, durante la alpha, puedes editar el título y la versión vertical.</li>
+<li>Puedes borrarlos y activar o desactivar la función cuando quieras.</li></ul>
+<p>Si tu canal no entra, o emites en Kick, quedan los otros dos caminos.</p>
+<h2 id="buenos">Qué hace bueno a un clip</h2>
+<ul><li>Lo interesante pasa en los dos primeros segundos.</li><li>Un solo momento, con su principio y su final.</li><li>Subtítulos: mucha gente lo ve sin sonido.</li><li>Un título que diga qué pasa.</li><li>Míralo entero antes de publicarlo: la IA también se equivoca.</li></ul>
+<h2 id="vertical">Llévalos a vertical</h2>
+<p>Shorts, TikTok y Reels se ven en vertical (9:16). Cómo se compone, en <a href="../directo-horizontal-a-vertical/">de horizontal a vertical y Shorts</a>. Para TikTok, guarda el clip vertical y súbelo tú desde su app.</p>
 
   <aside class="callout">
     <p class="eyebrow">Vodwise</p>
-    <h3>Lo que hará Vodwise</h3>
-    <p>Vodwise será una app para Windows que te acompaña en el directo y, al terminar, propone los mejores momentos de tu grabación de OBS como clips verticales con subtítulos. Tú apruebas cada uno antes de que se publique nada.</p>
+    <h3>Lo que hace Vodwise</h3>
+    <p>Vodwise es una app para Windows que te acompaña en el directo y, al terminar, propone los mejores momentos de tu grabación de OBS como clips verticales con subtítulos. Tú apruebas cada uno antes de que se publique nada.</p>
+    <p>Publicar en TikTok e Instagram desde Vodwise: <span class="wip wip-sm">En construcción</span></p>
     <div class="g-dl">
       <div class="g-dl-row"><button type="button" class="btn btn-off" disabled aria-disabled="true">Descargar para Windows</button><span class="wip">En construcción</span></div>
       <p class="wip-note">Aún no está disponible. Llegará más adelante.</p>
     </div>
   </aside>
 
-  <p class="g-next">Sigue leyendo: <a href="../directo-horizontal-a-vertical/">De horizontal a vertical y Shorts</a> · <a href="../subir-directo-twitch-a-youtube/">Subir un directo de Twitch a YouTube</a> · <a href="../">Todas las guías</a></p>
+  <h2 id="faq">Preguntas frecuentes</h2>
+  <div class="faq">
+    <details open><summary>¿Twitch tiene clips automáticos?</summary><p>Sí, en alpha: «Auto Clips» crea y publica clips por ti, y solo está abierto a canales que Twitch elige y emiten en inglés. Detalles en la <a href="https://help.twitch.tv/s/article/auto-clips?language=en_US" rel="noopener">ayuda de Twitch</a>.</p></details>
+    <details><summary>¿Cómo hago clips automáticos en Kick?</summary><p>En el artículo de ayuda de Kick sobre clips solo aparece el clip manual (botón de clip o tecla C, de 10 a 180 segundos). Para clips automáticos hace falta una herramienta externa que trabaje sobre tu directo guardado o tu grabación.</p></details>
+    <details><summary>¿Hay que revisar los clips que propone la IA?</summary><p>Sí. La IA puede elegir mal el momento o el corte. Míralos enteros antes de publicar.</p></details>
+    <details><summary>¿Puedo sacar clips automáticos gratis?</summary><p>A mano, sí. Con IA depende de la herramienta: muchas tienen un plan gratis con límites. Comprueba en su web qué incluye y si acepta Kick.</p></details>
+  </div>
+
+  <h2 id="fuentes">Fuentes</h2>
+  <ul class="fuentes">
+    <li><a href="https://help.twitch.tv/s/article/auto-clips?language=en_US" rel="noopener">Twitch: Acerca de Auto Clips (alpha)</a> (consultado el 12 de diciembre de 2026)</li>
+    <li><a href="https://help.twitch.tv/s/article/how-to-use-clips?language=en_US" rel="noopener">Twitch: Cómo crear, editar y compartir clips</a> (consultado el 12 de diciembre de 2026)</li>
+    <li><a href="https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick" rel="noopener">Kick: How to create clips on KICK</a> (consultado el 12 de diciembre de 2026)</li>
+  </ul>
+
+  <p class="g-next">Sigue leyendo: <a href="../sacar-clips-de-kick/">Sacar clips de Kick</a> · <a href="../directo-horizontal-a-vertical/">De horizontal a vertical y Shorts</a> · <a href="../subir-directo-twitch-a-youtube/">Subir un directo de Twitch a YouTube</a> · <a href="../">Todas las guías</a></p>
 </main>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -163,7 +203,7 @@
   <div class="wrap">
     <div class="cols">
       <div><a class="brand" href="../../"><img src="../../assets/logo.svg" alt="">Vodwise</a><p style="margin:10px 0 0;max-width:340px">Copiloto de directos y editor automático para streamers.</p><p style="margin:10px 0 0"><a href="mailto:soporte@vodwise.com">soporte@vodwise.com</a></p><div class="fcol"><span class="follow">Síguenos</span><ul class="social" aria-label="Redes sociales de Vodwise"><li><a href="https://x.com/VodwiseX" rel="noopener" target="_blank" aria-label="Vodwise en X"><svg aria-hidden="true" focusable="false"><use href="#i-x"/></svg></a></li><li><a href="https://www.instagram.com/vodwise/" rel="noopener" target="_blank" aria-label="Vodwise en Instagram"><svg class="st" aria-hidden="true" focusable="false"><use href="#i-ig"/></svg></a></li><li><a href="https://www.tiktok.com/@vodwise" rel="noopener" target="_blank" aria-label="Vodwise en TikTok"><svg aria-hidden="true" focusable="false"><use href="#i-tt"/></svg></a></li><li><a href="https://www.youtube.com/@VodwiseBot" rel="noopener" target="_blank" aria-label="Vodwise en YouTube"><svg aria-hidden="true" focusable="false"><use href="#i-yt"/></svg></a></li><li><a href="https://www.facebook.com/profile.php?id=61595230036153" rel="noopener" target="_blank" aria-label="Vodwise en Facebook"><svg aria-hidden="true" focusable="false"><use href="#i-fb"/></svg></a></li><li><a href="https://www.threads.net/@vodwise" rel="noopener" target="_blank" aria-label="Vodwise en Threads"><svg class="st" aria-hidden="true" focusable="false"><use href="#i-th"/></svg></a></li></ul></div></div>
-      <div><strong style="color:var(--text)">Producto</strong><br><a href="../../funciones.html">Funciones</a><br><a href="../../precios.html">Precios</a><br><a href="../../alternativas/">Alternativas</a><br><a href="../" hreflang="es">Guías</a><br><a href="../../ayuda.html">Ayuda</a><br><a href="../../descargar.html">Descargar</a></div>
+      <div><strong style="color:var(--text)">Producto</strong><br><a href="../../que-es-vodwise/">Qué es Vodwise</a><br><a href="../../funciones.html">Funciones</a><br><a href="../../precios.html">Precios</a><br><a href="../../alternativas/">Alternativas</a><br><a href="../">Guías</a><br><a href="../../ayuda.html">Ayuda</a><br><a href="../../descargar.html">Descargar</a></div>
       <div><strong style="color:var(--text)">Legal</strong><br><a href="../../privacidad.html">Política de privacidad</a><br><a href="../../condiciones.html">Condiciones del servicio</a><br><a href="../../aviso-legal.html">Aviso legal</a><br><a href="../../devoluciones.html">Devoluciones</a></div>
     </div>
     <div class="inception"><img src="../../assets/nvidia-inception-program-badge-rgb-for-screen.svg" width="104" height="45" alt="NVIDIA Inception Program"><p>Vodwise Labs es miembro del programa NVIDIA Inception.</p></div>

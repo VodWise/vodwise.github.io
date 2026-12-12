@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-hashes' 'sha256-sT0CMEn6HNO6l4QB8iktLc9YOxKk2iWkcoaYx9yAYPA=' 'sha256-JZOPkz2v+7VKbsqQgyWHBoKtnxd7DcdzCPwatkV9ZkI=' 'sha256-bEGJjLRfkOU98uRaqMnKlJMX0drq4qpkBADNTQ0Je9s=' 'sha256-/3kWSXHts8LrwfemLzY9W0tOv5I4eLIhrf0pT8cU0WI='; img-src 'self'; base-uri 'none'; form-action 'none'; media-src 'self'; connect-src https://cloud.vodwise.com">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cortes automáticos de live na Twitch e Kick</title>
+<meta name="description" content="Três jeitos de tirar cortes das suas lives da Twitch e da Kick (na mão, com IA web ou no PC), o que é o Auto Clips da Twitch e como deixar vertical.">
+<meta name="theme-color" content="#0b0f17">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../assets/logo.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://vodwise.com/pt/guias/cortes-automaticos-twitch-kick/">
+<link rel="alternate" hreflang="es" href="https://vodwise.com/guias/clips-automaticos-twitch-kick/">
+<link rel="alternate" hreflang="en" href="https://vodwise.com/en/guides/automatic-twitch-kick-clips/">
+<link rel="alternate" hreflang="pt-BR" href="https://vodwise.com/pt/guias/cortes-automaticos-twitch-kick/">
+<link rel="alternate" hreflang="x-default" href="https://vodwise.com/guias/clips-automaticos-twitch-kick/">
+<meta property="og:title" content="Cortes automáticos de live na Twitch e Kick">
+<meta property="og:description" content="Três jeitos de tirar cortes das suas lives da Twitch e da Kick (na mão, com IA web ou no PC), o que é o Auto Clips da Twitch e como deixar vertical.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Vodwise">
+<meta property="og:url" content="https://vodwise.com/pt/guias/cortes-automaticos-twitch-kick/">
+<meta property="og:image" content="https://vodwise.com/assets/og/guia-cortes-pt.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cortes automáticos de live na Twitch e na Kick: como tirar os seus">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../../assets/styles.css">
+<link rel="stylesheet" href="../../../assets/nav.css">
+<script src="../../../assets/nav.js" defer></script>
+<link rel="stylesheet" href="../../../assets/guias.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://vodwise.com/pt/guias/cortes-automaticos-twitch-kick/#article",
+      "headline": "Cortes automáticos de live na Twitch e na Kick: como tirar os seus",
+      "description": "Três jeitos de tirar cortes das suas lives da Twitch e da Kick (na mão, com IA web ou no PC), o que é o Auto Clips da Twitch e como deixar vertical.",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "mainEntityOfPage": "https://vodwise.com/pt/guias/cortes-automaticos-twitch-kick/",
+      "image": "https://vodwise.com/assets/og/guia-cortes-pt.jpg",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://vodwise.com/#organization",
+        "name": "Vodwise",
+        "url": "https://vodwise.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://vodwise.com/assets/logo-512.png",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "publisher": {
+        "@id": "https://vodwise.com/#organization"
+      },
+      "citation": [
+        "https://help.twitch.tv/s/article/auto-clips?language=en_US",
+        "https://help.twitch.tv/s/article/how-to-use-clips?language=en_US",
+        "https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Vodwise",
+          "item": "https://vodwise.com/pt/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guias",
+          "item": "https://vodwise.com/pt/guias/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cortes automáticos",
+          "item": "https://vodwise.com/pt/guias/cortes-automaticos-twitch-kick/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="/assets/visitas.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../"><img src="../../../assets/logo.svg" alt="">Vodwise</a>
+    <nav class="menu" aria-label="Principal">
+      <a class="hide-sm" href="../../funcionalidades/">Funções</a>
+      <a class="hide-sm" href="../../precos/">Preços</a>
+      <a class="hide-sm" href="../../ajuda/">Ajuda</a>
+      <a class="lang-switch" href="../../../guias/clips-automaticos-twitch-kick/" hreflang="es" lang="es">ES</a>
+      <a class="lang-switch" href="../../../en/guides/automatic-twitch-kick-clips/" hreflang="en" lang="en">EN</a>
+      <a class="btn btn-ghost btn-sm entrar" href="/cuenta">Entrar</a>
+      <a class="btn btn-primary btn-sm descargar" href="../../descargar.html">Baixar</a>
+      <details class="menu-m">
+        <summary aria-label="Abrir o menu"><span class="menu-m-icono" aria-hidden="true"></span></summary>
+        <div class="menu-m-panel">
+          <a href="../../funcionalidades/">Funções</a>
+          <a href="../../precos/">Preços</a>
+          <a href="../../ajuda/">Ajuda</a>
+          <a href="/cuenta">Entrar</a>
+          <a class="menu-m-idioma" href="../../../guias/clips-automaticos-twitch-kick/" hreflang="es" lang="es">Español</a>
+          <a class="menu-m-idioma" href="../../../en/guides/automatic-twitch-kick-clips/" hreflang="en" lang="en">English</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <nav class="crumbs" aria-label="Caminho"><a href="../../">Vodwise</a> › <a href="../">Guias</a> › Cortes automáticos</nav>
+  <h1>Cortes automáticos de live na Twitch e na Kick: como tirar os seus</h1>
+  <p class="meta">Guia · atualizado em <time datetime="2026-12-13">13 de dezembro de 2026</time></p>
+  <p class="lead">Depois de uma live de várias horas, só dois ou três momentos valem a pena ser compartilhados, e procurar isso na mão toma a tarde inteira. Aqui estão três caminhos para tirar cortes da Twitch e da Kick.</p>
+  <div class="corto"><strong>Em resumo</strong><p>Há três caminhos para tirar cortes de uma live da Twitch ou da Kick: na mão, com o botão de clipe (grátis; até 60 segundos na Twitch e de 10 a 180 na Kick), com uma ferramenta web de IA que sugere momentos, ou com um programa no PC. A Twitch também testa o Auto Clips, um alfa limitado a canais em inglês que a Twitch escolhe.</p></div>
+  <div class="toc">
+    <strong>Neste guia</strong>
+    <ol>
+      <li><a href="#gravar">Guarde a live</a></li>
+      <li><a href="#caminhos">Três jeitos de tirar cortes</a></li>
+      <li><a href="#twitch-auto">O Auto Clips da Twitch</a></li>
+      <li><a href="#bons">O que faz um corte ser bom</a></li>
+      <li><a href="#vertical">Passe para vertical</a></li>
+      <li><a href="#faq">Perguntas frequentes</a></li>
+    </ol>
+  </div>
+
+<h2 id="gravar">Guarde a live</h2>
+<p>Um corte sai de um vídeo, então primeiro você precisa dele:</p>
+<ul><li><strong>A live salva no seu canal.</strong> Cada plataforma guarda por tempo limitado: veja quanto e não deixe para depois.</li>
+<li><strong>A gravação do OBS.</strong> Você fica com ela o tempo que quiser. No modo de saída Avançado (Configurações › Saída) dá para escolher quais faixas de áudio são gravadas.</li></ul>
+<h2 id="caminhos">Três jeitos de tirar cortes</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Caminho</th><th scope="col">Quem escolhe os momentos</th><th scope="col">Onde se faz</th><th scope="col">Atenção</th></tr></thead><tbody>
+<tr><th scope="row">Na mão</th><td>Você</td><td>Botão de clipe da plataforma durante a live, ou um editor depois</td><td>É grátis, mas toma tempo. Na Twitch o clipe tem até 60 s; na Kick, de 10 a 180 s.</td></tr>
+<tr><th scope="row">Ferramenta web de IA</th><td>A IA sugere, você escolhe</td><td>Num site: conecta o canal ou cola um link (Eklipse, StreamLadder ou Opus Clip, por exemplo)</td><td>Veja no site se há plano grátis e se aceita Kick. Revise cada corte.</td></tr>
+<tr><th scope="row">Programa no PC</th><td>A IA sugere sobre a sua gravação, você aprova</td><td>No seu PC, com a gravação do OBS</td><td>Precisa de Windows e da gravação salva. É o caminho do Vodwise.</td></tr>
+</tbody></table></div>
+<h2 id="twitch-auto">O Auto Clips da Twitch</h2>
+<p>O Auto Clips cria e publica clipes para você. Hoje é um <strong>alfa limitado</strong>: a ajuda da Twitch pede um canal em inglês, com transmissões passadas salvas, VODs sempre publicados e clipes e Auto Clips ativados. Você pede acesso pelas Configurações de clipes e a Twitch avisa por e-mail se aceitar. Se a sua live é em português, ele ainda não serve para você.</p>
+<ul><li>Também clipa por voz: diga «Twitch, Clip That» e ele salva os 60 segundos anteriores.</li>
+<li>Os clipes costumam aparecer uns 30 minutos depois do fim da live. As legendas vêm ligadas por padrão e, durante o alfa, dá para editar o título e o layout vertical.</li>
+<li>Dá para apagar e ligar ou desligar o recurso quando quiser.</li></ul>
+<h2 id="bons">O que faz um corte ser bom</h2>
+<ul><li>O interessante acontece nos dois primeiros segundos.</li><li>Um momento só, com começo e fim.</li><li>Legendas: muita gente assiste sem som.</li><li>Um título que diga o que acontece.</li><li>Assista inteiro antes de publicar: a IA também erra.</li></ul>
+<h2 id="vertical">Passe para vertical</h2>
+<p>Shorts, TikTok e Reels são vistos na vertical (9:16). Salve o corte vertical e envie você mesmo pelo aplicativo do TikTok.</p>
+
+  <aside class="callout">
+    <p class="eyebrow">Vodwise</p>
+    <h3>O que o Vodwise faz</h3>
+    <p>O Vodwise é um app para Windows que acompanha você na live e, no fim, sugere os melhores momentos da sua gravação do OBS como cortes verticais com legendas. Você aprova cada um antes de publicar qualquer coisa.</p>
+    <p>Publicar no TikTok e no Instagram pelo Vodwise: <span class="wip wip-sm">Em construção</span></p>
+    <div class="g-dl">
+      <div class="g-dl-row"><button type="button" class="btn btn-off" disabled aria-disabled="true">Baixar para Windows</button><span class="wip">Em construção</span></div>
+      <p class="wip-note">Ainda não está disponível. Chegará mais adiante.</p>
+    </div>
+  </aside>
+
+  <h2 id="faq">Perguntas frequentes</h2>
+  <div class="faq">
+    <details open><summary>A Twitch tem cortes automáticos?</summary><p>Tem, em alfa: o Auto Clips cria e publica clipes para você, só para canais que a Twitch seleciona e que transmitem em inglês. Veja a <a href="https://help.twitch.tv/s/article/auto-clips?language=en_US" rel="noopener">ajuda da Twitch</a>.</p></details>
+    <details><summary>Que programa faz cortes automáticos na Kick?</summary><p>O artigo de ajuda da Kick sobre clipes só descreve o clipe manual (botão de clipe ou tecla C, de 10 a 180 segundos). Para cortes automáticos é preciso uma ferramenta externa que trabalhe sobre a live salva ou a sua gravação.</p></details>
+    <details><summary>Dá para fazer cortes automáticos de graça?</summary><p>Na mão, sim. Com IA depende da ferramenta: muitas têm plano grátis com limites. Confira no site o que inclui e se aceita Kick.</p></details>
+  </div>
+
+  <h2 id="fontes">Fontes</h2>
+  <ul class="fuentes">
+    <li><a href="https://help.twitch.tv/s/article/auto-clips?language=en_US" rel="noopener">Twitch Help: About Auto Clips Alpha Testing</a> (consultado em 12 de dezembro de 2026)</li>
+    <li><a href="https://help.twitch.tv/s/article/how-to-use-clips?language=en_US" rel="noopener">Twitch Help: How to Create, Edit, and Share Clips</a> (consultado em 12 de dezembro de 2026)</li>
+    <li><a href="https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick" rel="noopener">Kick Help: How to create clips on KICK</a> (consultado em 12 de dezembro de 2026)</li>
+  </ul>
+
+  <p class="g-next">Continue lendo: <a href="../live-da-twitch-para-youtube/">Live da Twitch para o YouTube</a> · <a href="../crescer-na-kick/">Crescer na Kick</a> · <a href="../">Todos os guias</a></p>
+</main>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r=".6"/></symbol>
+<symbol id="i-tt" viewBox="0 0 24 24"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.2 6.2 0 1 0 5.3 6.1V8.7a7.7 7.7 0 0 0 4.5 1.4V6.9A4.5 4.5 0 0 1 16.6 2z"/></symbol>
+<symbol id="i-yt" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></symbol>
+<symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.7V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.2H7.6V13h2.7v8z"/></symbol>
+<symbol id="i-th" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M15.2 12v1.4a2.6 2.6 0 0 0 5.2 0V12a8.4 8.4 0 1 0-3.4 6.7"/></symbol>
+<symbol id="i-dc" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M20 5.5A16 16 0 0 0 16 4.3l-.5 1a14.5 14.5 0 0 0-7 0l-.5-1A16 16 0 0 0 4 5.5C1.5 9.3.8 13 1.1 16.6A16 16 0 0 0 6 19l1-1.6c-.6-.2-1.1-.5-1.6-.8l.4-.3a11.500 11.500 0 0 0 12.4 0l.4.3c-.5.3-1 .6-1.6.8l1 1.6a16 16 0 0 0 4.9-2.4c.4-4.2-.7-7.900-2.900-11.100zM8.700 14.400c-1 0-1.700-.9-1.700-2s.7-2 1.700-2 1.800.9 1.700 2c0 1.100-.7 2-1.700 2zm6.600 0c-1 0-1.700-.9-1.700-2s.7-2 1.700-2 1.700.9 1.700 2-.7 2-1.700 2z"/></symbol>
+</defs></svg>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="brand" href="../../../"><img src="../../../assets/logo.svg" alt="">Vodwise</a><p style="margin:10px 0 0;max-width:340px">Copiloto de lives e editor automático para streamers.</p><p style="margin:10px 0 0"><a href="mailto:soporte@vodwise.com">soporte@vodwise.com</a></p><div class="fcol"><span class="follow">Siga-nos</span><ul class="social" aria-label="Redes sociais da Vodwise"><li><a href="https://x.com/VodwiseX" rel="noopener" target="_blank" aria-label="Vodwise no X"><svg aria-hidden="true" focusable="false"><use href="#i-x"/></svg></a></li><li><a href="https://www.instagram.com/vodwise/" rel="noopener" target="_blank" aria-label="Vodwise no Instagram"><svg class="st" aria-hidden="true" focusable="false"><use href="#i-ig"/></svg></a></li><li><a href="https://www.tiktok.com/@vodwise" rel="noopener" target="_blank" aria-label="Vodwise no TikTok"><svg aria-hidden="true" focusable="false"><use href="#i-tt"/></svg></a></li><li><a href="https://www.youtube.com/@VodwiseBot" rel="noopener" target="_blank" aria-label="Vodwise no YouTube"><svg aria-hidden="true" focusable="false"><use href="#i-yt"/></svg></a></li><li><a href="https://www.facebook.com/profile.php?id=61595230036153" rel="noopener" target="_blank" aria-label="Vodwise no Facebook"><svg aria-hidden="true" focusable="false"><use href="#i-fb"/></svg></a></li><li><a href="https://www.threads.net/@vodwise" rel="noopener" target="_blank" aria-label="Vodwise no Threads"><svg class="st" aria-hidden="true" focusable="false"><use href="#i-th"/></svg></a></li></ul></div></div>
+      <div><strong style="color:var(--text)">Produto</strong><br><a href="../../o-que-e-vodwise/">O que é o Vodwise</a><br><a href="../../funcionalidades/">Funções</a><br><a href="../../precos/">Preços</a><br><a href="../../comparativo/">Alternativas</a><br><a href="../">Guias</a><br><a href="../../ajuda/">Ajuda</a><br><a href="../../descargar.html">Baixar</a></div>
+      <div><strong style="color:var(--text)">Legal</strong><br><a href="../../../privacidad.html">Política de privacidade</a><br><a href="../../../condiciones.html">Termos de serviço</a><br><a href="../../aviso-legal.html">Aviso legal</a><br><a href="../../../devoluciones.html">Reembolsos</a></div>
+    </div>
+    <div class="inception"><img src="../../../assets/nvidia-inception-program-badge-rgb-for-screen.svg" width="104" height="45" alt="NVIDIA Inception Program"><p>A Vodwise Labs é membro do programa NVIDIA Inception.</p></div>
+    <p class="legal">O Vodwise usa os <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">Serviços da API do YouTube</a>: <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a> e <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>. Twitch, Kick, YouTube, TikTok, Instagram, X, Facebook, Threads e Discord são marcas de seus respectivos proprietários; o Vodwise não é afiliado a eles. © 2025 NVIDIA, the NVIDIA logo, and NVIDIA Inception are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries.<br>© 2026 Vodwise Labs, S.L.U.</p>
+  </div>
+</footer>
+</body>
+</html>

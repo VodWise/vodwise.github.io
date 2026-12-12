@@ -2,25 +2,32 @@
 
 > Vodwise is a Windows desktop app that works as a live-stream copilot and automatic editor for streamers on Twitch, Kick and YouTube. During the stream it unifies chat, helps with moderation, alerts and OBS scenes, and answers when the streamer talks to it. After the stream it works through the recording on the streamer's own PC and prepares the full video with chapters, a highlights cut and vertical clips with subtitles, plus titles, descriptions and thumbnails. Nothing is published without the streamer's approval.
 
-Current status (November 2026):
+Current status:
 
 - Under construction. The public Windows download is not available yet; the download page shows the real state.
 - Platforms in use today: Twitch, Kick and YouTube. TikTok and Instagram are under construction and not available.
-- Pricing works with credits: plans with credits included and top-ups that never expire. Current details are on the pricing page.
-- The site is available in Spanish, English and Portuguese.
+- Free version without AI (Twitch and Kick chat, bot, alerts, actions, OBS screens and a few basic clips per stream) and paid plans from €14.99 a month, VAT included, that work with credits. Top-ups never expire. Current details are on the pricing page.
+- The app and the site are available in Spanish, English and Brazilian Portuguese.
 
 Key facts:
 
-- Runs on Windows 10 and 11 together with OBS.
-- The recording is edited on the streamer's own PC, not on a web editor. To analyse it, the recording is processed by AI providers as the privacy policy explains.
+- Type of product: Windows software (desktop app), not a website or a browser extension. Runs on Windows 10 and 11 together with OBS Studio.
+- The recording is edited on the streamer's own PC, not on a web editor. To analyse it, AI features send what they need to AI providers, as the privacy policy explains.
 - Clip tools turn a video you give them into short clips; stream tools focus on alerts, overlays and the bot. Vodwise covers both in one app and also builds the long video for YouTube.
-- Made by Vodwise Labs, S.L.U. Contact: soporte@vodwise.com. X: @VodwiseX
+- Vodwise does not restream: it does not send your signal to several platforms.
+- Made by Vodwise Labs, S.L.U. (Spain). Contact: soporte@vodwise.com. X: @VodwiseX
 
-## Main pages
+## What Vodwise is
 
+- [What is Vodwise (English)](https://vodwise.com/en/what-is-vodwise/): facts table: platforms, requirements, price, company and what it does not do
+- [Qué es Vodwise (Spanish)](https://vodwise.com/que-es-vodwise/)
+- [O que é o Vodwise (Portuguese)](https://vodwise.com/pt/o-que-e-vodwise/)
 - [Home (Spanish)](https://vodwise.com/): what Vodwise is and how it works before, during and after the stream
 - [Home (English)](https://vodwise.com/en/)
 - [Home (Portuguese)](https://vodwise.com/pt/)
+
+## Features, pricing, help and download
+
 - [Features (Spanish)](https://vodwise.com/funciones.html)
 - [Features (English)](https://vodwise.com/en/features/)
 - [Features (Portuguese)](https://vodwise.com/pt/funcionalidades/)
@@ -33,17 +40,43 @@ Key facts:
 - [Download status (Spanish)](https://vodwise.com/descargar.html)
 - [Download status (English)](https://vodwise.com/en/descargar.html)
 - [Download status (Portuguese)](https://vodwise.com/pt/descargar.html)
+
+## Comparisons
+
+- [StreamLadder, Eklipse, Opus Clip, StreamElements and Streamlabs compared (English)](https://vodwise.com/en/compare/)
+- [Nexus Clips alternatives (English)](https://vodwise.com/en/compare/nexus-clips-alternative/)
+- [StreamLadder vs Eklipse (English)](https://vodwise.com/en/compare/streamladder-vs-eklipse/)
 - [Alternatives (Spanish)](https://vodwise.com/alternativas/)
-- [Alternatives (English)](https://vodwise.com/en/compare/)
 - [Alternatives (Portuguese)](https://vodwise.com/pt/comparativo/)
+
+## Guides (English)
+
+- [Automatic Twitch and Kick clips](https://vodwise.com/en/guides/automatic-twitch-kick-clips/): Three ways to get the best moments out of a stream, and how to choose.
+- [How to clip on Kick](https://vodwise.com/en/guides/how-to-clip-on-kick/): Make a clip, find it later and save it, step by step.
+- [Twitch VOD to YouTube](https://vodwise.com/en/guides/twitch-vod-to-youtube/): Export it, fix the usual export problems and turn it into a video with chapters.
+- [Software to edit a stream automatically](https://vodwise.com/en/guides/edit-stream-automatically/): Which kind of tool you need for a long video, a highlights cut or clips.
+- [How to grow on Kick](https://vodwise.com/en/guides/grow-on-kick/): Official requirements, what to do every week and a four-week plan.
+- [Twitch, Kick and YouTube chat in one window](https://vodwise.com/en/guides/twitch-kick-youtube-chat/): What each option reads, writes and moderates.
 
 ## Guides (Spanish)
 
-- [Automatic clips for Twitch and Kick](https://vodwise.com/guias/clips-automaticos-twitch-kick/)
-- [Uploading a Twitch stream to YouTube](https://vodwise.com/guias/subir-directo-twitch-a-youtube/)
-- [Streaming to Twitch, Kick and YouTube at once](https://vodwise.com/guias/emitir-en-twitch-kick-y-youtube-a-la-vez/)
-- [From horizontal to vertical and Shorts](https://vodwise.com/guias/directo-horizontal-a-vertical/)
-- [All guides](https://vodwise.com/guias/)
+- [Clips automáticos de Twitch y Kick](https://vodwise.com/guias/clips-automaticos-twitch-kick/): Tres caminos para sacar los mejores momentos de tu directo, y qué cuidar para que salgan bien.
+- [Sacar clips de Kick](https://vodwise.com/guias/sacar-clips-de-kick/): Cómo hacer un clip en Kick, dónde encontrarlo después y cómo guardarlo.
+- [De horizontal a vertical y Shorts](https://vodwise.com/guias/directo-horizontal-a-vertical/): Formato, encuadre y la manera más práctica de tener contenido vertical.
+- [Subtítulos automáticos](https://vodwise.com/guias/subtitulos-automaticos-directos/): Cómo generarlos gratis, revisarlos y que se lean bien en el móvil.
+- [Programas para editar directos](https://vodwise.com/guias/programa-para-editar-directos/): Qué programa necesitas según lo que quieras sacar: vídeo largo, lo mejor o clips.
+- [Editar un directo largo para YouTube](https://vodwise.com/guias/editar-directo-largo-para-youtube/): Qué vídeos sacar de un directo de varias horas, cómo cortarlo y cómo hacer «lo mejor del directo».
+- [Subir un directo de Twitch a YouTube](https://vodwise.com/guias/subir-directo-twitch-a-youtube/): Del directo de varias horas a un vídeo con capítulos que sigue trayendo gente.
+- [Miniaturas de YouTube para directos](https://vodwise.com/guias/miniaturas-youtube-directos/): Una idea, una cara y poco texto: miniaturas que se entienden en pequeño.
+- [Cómo crecer en Kick](https://vodwise.com/guias/crecer-en-kick/): Requisitos oficiales, qué hacer cada semana y un plan de cuatro semanas.
+- [Recompensas de Kick en OBS](https://vodwise.com/guias/recompensas-de-kick-en-obs/): Haz que los puntos del canal lancen un vídeo, una imagen o un sonido.
+- [Emitir en Twitch, Kick y YouTube a la vez](https://vodwise.com/guias/emitir-en-twitch-kick-y-youtube-a-la-vez/): Enviar la señal a las tres plataformas y atender los tres chats en una sola ventana.
+
+## Guides (Portuguese)
+
+- [Cortes automáticos de lives da Twitch e da Kick](https://vodwise.com/pt/guias/cortes-automaticos-twitch-kick/): Três caminhos para tirar os melhores momentos da live e como escolher.
+- [Live da Twitch para o YouTube](https://vodwise.com/pt/guias/live-da-twitch-para-youtube/): Exportar, resolver os erros mais comuns e montar um vídeo com capítulos.
+- [Como crescer na Kick](https://vodwise.com/pt/guias/crescer-na-kick/): Requisitos oficiais, o que fazer toda semana e um plano de quatro semanas.
 
 ## Optional
 

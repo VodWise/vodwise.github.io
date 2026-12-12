@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-hashes' 'sha256-sT0CMEn6HNO6l4QB8iktLc9YOxKk2iWkcoaYx9yAYPA=' 'sha256-JZOPkz2v+7VKbsqQgyWHBoKtnxd7DcdzCPwatkV9ZkI=' 'sha256-bEGJjLRfkOU98uRaqMnKlJMX0drq4qpkBADNTQ0Je9s=' 'sha256-/3kWSXHts8LrwfemLzY9W0tOv5I4eLIhrf0pT8cU0WI='; img-src 'self'; base-uri 'none'; form-action 'none'; media-src 'self'; connect-src https://cloud.vodwise.com">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twitch VOD to YouTube: export, limits, chapters</title>
+<meta name="description" content="How to export a Twitch VOD to YouTube, why it fails over 15 minutes, how long Twitch and Kick keep your streams, and the chapter rules, from official help.">
+<meta name="theme-color" content="#0b0f17">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../assets/logo.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://vodwise.com/en/guides/twitch-vod-to-youtube/">
+<link rel="alternate" hreflang="es" href="https://vodwise.com/guias/subir-directo-twitch-a-youtube/">
+<link rel="alternate" hreflang="en" href="https://vodwise.com/en/guides/twitch-vod-to-youtube/">
+<link rel="alternate" hreflang="pt-BR" href="https://vodwise.com/pt/guias/live-da-twitch-para-youtube/">
+<link rel="alternate" hreflang="x-default" href="https://vodwise.com/guias/subir-directo-twitch-a-youtube/">
+<meta property="og:title" content="Twitch VOD to YouTube: export, limits, chapters">
+<meta property="og:description" content="How to export a Twitch VOD to YouTube, why it fails over 15 minutes, how long Twitch and Kick keep your streams, and the chapter rules, from official help.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Vodwise">
+<meta property="og:url" content="https://vodwise.com/en/guides/twitch-vod-to-youtube/">
+<meta property="og:image" content="https://vodwise.com/assets/og/guide-vod-youtube.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to put a Twitch VOD on YouTube (and why export fails)">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../../assets/styles.css">
+<link rel="stylesheet" href="../../../assets/nav.css">
+<script src="../../../assets/nav.js" defer></script>
+<link rel="stylesheet" href="../../../assets/guias.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://vodwise.com/en/guides/twitch-vod-to-youtube/#article",
+      "headline": "How to put a Twitch VOD on YouTube (and why export fails)",
+      "description": "How to export a Twitch VOD to YouTube, why it fails over 15 minutes, how long Twitch and Kick keep your streams, and the chapter rules, from official help.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "mainEntityOfPage": "https://vodwise.com/en/guides/twitch-vod-to-youtube/",
+      "image": "https://vodwise.com/assets/og/guide-vod-youtube.jpg",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://vodwise.com/#organization",
+        "name": "Vodwise",
+        "url": "https://vodwise.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://vodwise.com/assets/logo-512.png",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "publisher": {
+        "@id": "https://vodwise.com/#organization"
+      },
+      "citation": [
+        "https://help.twitch.tv/articles/en_US/Knowledge/video-on-demand",
+        "https://support.google.com/youtube/answer/71673?hl=en",
+        "https://support.google.com/youtube/answer/9884579?hl=en",
+        "https://support.google.com/youtube/answer/9057455?hl=en",
+        "https://help.kick.com/en/articles/7112432-kick-stream-replays-vods"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Vodwise",
+          "item": "https://vodwise.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://vodwise.com/en/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Twitch VOD to YouTube",
+          "item": "https://vodwise.com/en/guides/twitch-vod-to-youtube/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="/assets/visitas.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../"><img src="../../../assets/logo.svg" alt="">Vodwise</a>
+    <nav class="menu" aria-label="Main">
+      <a class="hide-sm" href="../../features/">Features</a>
+      <a class="hide-sm" href="../../pricing/">Pricing</a>
+      <a class="hide-sm" href="../../help/">Help</a>
+      <a class="lang-switch" href="../../../guias/subir-directo-twitch-a-youtube/" hreflang="es" lang="es">ES</a>
+      <a class="lang-switch" href="../../../pt/guias/live-da-twitch-para-youtube/" hreflang="pt-BR" lang="pt-BR">PT</a>
+      <a class="btn btn-ghost btn-sm entrar" href="/cuenta">Sign in</a>
+      <a class="btn btn-primary btn-sm descargar" href="../../descargar.html">Download</a>
+      <details class="menu-m">
+        <summary aria-label="Open the menu"><span class="menu-m-icono" aria-hidden="true"></span></summary>
+        <div class="menu-m-panel">
+          <a href="../../features/">Features</a>
+          <a href="../../pricing/">Pricing</a>
+          <a href="../../help/">Help</a>
+          <a href="/cuenta">Sign in</a>
+          <a class="menu-m-idioma" href="../../../guias/subir-directo-twitch-a-youtube/" hreflang="es" lang="es">Español</a>
+          <a class="menu-m-idioma" href="../../../pt/guias/live-da-twitch-para-youtube/" hreflang="pt-BR" lang="pt-BR">Português</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Vodwise</a> › <a href="../">Guides</a> › Twitch VOD to YouTube</nav>
+  <h1>How to put a Twitch VOD on YouTube (and why export fails)</h1>
+  <p class="meta">Guide · updated <time datetime="2026-12-13">December 13, 2026</time></p>
+  <p class="lead">Twitch keeps most VODs only a few days, and an unverified YouTube account stops at 15 minutes. Sort out both before you export.</p>
+  <div class="corto"><strong>In short</strong><p>Connect YouTube on your Twitch Connections page, open the VOD in Video Producer and choose Export. YouTube accounts that are not verified only take videos up to 15 minutes, so verify first. Twitch keeps VODs 7 days for most accounts, 14 for Affiliates and 60 for Partners, Prime and Turbo. YouTube accepts up to 12 hours or 256 GB, and chapters need a 0:00 start.</p></div>
+  <div class="toc">
+    <strong>In this guide</strong>
+    <ol>
+      <li><a href="#export">Export from Twitch in four steps</a></li>
+      <li><a href="#fails">Why your Twitch VOD is not exporting</a></li>
+      <li><a href="#storage">How long Twitch and Kick keep your VODs</a></li>
+      <li><a href="#limits">YouTube limits that matter</a></li>
+      <li><a href="#chapters">Add chapters</a></li>
+      <li><a href="#edit">Upload it raw or edit it first</a></li>
+      <li><a href="#faq">Frequently asked questions</a></li>
+    </ol>
+  </div>
+
+<h2 id="export">Export from Twitch in four steps</h2>
+<ol>
+<li>On Twitch, open your Connections page and connect your YouTube account.</li>
+<li>Open your Creator Dashboard, then <strong>Video Producer</strong> under the Content menu.</li>
+<li>Click the three dots next to the VOD and choose <strong>Export</strong>.</li>
+<li>Follow the prompts to finish the export.</li>
+</ol>
+<p>Prefer to edit first? Download the VOD instead and upload the file yourself. Twitch has no bulk download, so it is one video at a time.</p>
+<h2 id="fails">Why your Twitch VOD is not exporting</h2>
+<ul>
+<li><strong>YouTube is not verified.</strong> Twitch itself says you must verify your YouTube account to upload anything over 15 minutes.</li>
+<li><strong>YouTube is not connected.</strong> Without the link on Connections, there is no Export option.</li>
+<li><strong>The VOD is gone.</strong> It passed its storage time, or <em>Store past broadcasts</em> was off when you streamed. Twitch Support cannot recover an unsaved broadcast.</li>
+</ul>
+<p>We did not find a list of export error messages in Twitch's help, so if none of these fits, contact Twitch Support.</p>
+<h2 id="storage">How long Twitch and Kick keep your VODs</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Account</th><th scope="col">Past broadcasts are kept</th></tr></thead><tbody>
+<tr><th scope="row">Twitch Partner, Prime or Turbo</th><td>60 days</td></tr>
+<tr><th scope="row">Twitch Affiliate</th><td>14 days</td></tr>
+<tr><th scope="row">Other Twitch broadcasters</th><td>7 days</td></tr>
+<tr><th scope="row">Kick, verified streamer</th><td>Up to 30 days, 30 replays at a time</td></tr>
+<tr><th scope="row">Kick, not verified</th><td>7 days, 16 replays at a time</td></tr>
+</tbody></table></div>
+<p>On Twitch, Highlights and Uploads stay until you delete them, but share a 100-hour limit.</p>
+<h2 id="limits">YouTube limits that matter</h2>
+<ul>
+<li>Unverified accounts: videos up to 15 minutes. Verify with a text message or an automated voice call.</li>
+<li>Verified accounts: up to 256 GB or 12 hours, whichever is less.</li>
+<li>YouTube Studio's trim and cut tool works on videos shorter than six hours.</li>
+</ul>
+<h2 id="chapters">Add chapters</h2>
+<p>Chapters turn a four-hour stream into something people can scan. YouTube's rules for manual chapters, written in the description:</p>
+<ul>
+<li>The first timestamp must be 00:00.</li>
+<li>List at least three timestamps, in ascending order.</li>
+<li>Each chapter lasts at least 10 seconds.</li>
+</ul>
+<h2 id="edit">Upload it raw or edit it first</h2>
+<p>Free and manual: download the VOD or use your OBS recording, cut the dead time in a free editor, add chapters, upload as private and check it before publishing. If you would rather not do that after every stream, see <a href="../edit-stream-automatically/">how to edit a stream automatically</a>. A raw export works as an archive; a trimmed video is easier to watch.</p>
+
+  <aside class="callout">
+    <p class="eyebrow">Vodwise</p>
+    <h3>What Vodwise does here</h3>
+    <p>Vodwise is a Windows app that takes your OBS recording after the stream, trims the dead time and builds the full video with chapters, title, description and thumbnail on your PC. It uploads to YouTube as private, so you review it before publishing. This is a paid feature; see <a href="../../pricing/">pricing</a>. <span class="estado-dl">The public download is under construction.</span></p>
+    <div class="g-dl">
+      <div class="g-dl-row"><button type="button" class="btn btn-off" disabled aria-disabled="true">Download for Windows</button><span class="wip">Under construction</span></div>
+      <p class="wip-note">Not available yet. Coming later.</p>
+    </div>
+  </aside>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details open><summary>Why isn't my Twitch VOD exporting to YouTube?</summary><p>The usual causes are an unverified YouTube account (over 15 minutes), a YouTube account that is not connected on Twitch, or a VOD that expired or was never stored. We found no list of error codes in Twitch's help.</p></details>
+    <details><summary>How long does Twitch keep VODs?</summary><p>60 days for Partners, Prime and Turbo, 14 days for Affiliates and 7 days for everyone else. Highlights and Uploads stay, within a 100-hour limit.</p></details>
+    <details><summary>Can I upload a Twitch VOD to YouTube with chapters?</summary><p>Yes, but add them yourself in the YouTube description: start at 00:00, at least three timestamps, 10 seconds minimum each.</p></details>
+    <details><summary>How long are Kick VODs kept?</summary><p>Kick says verified streamers keep replays up to 30 days and non-verified streamers 7 days.</p></details>
+  </div>
+
+  <h2 id="sources">Sources</h2>
+  <ul class="fuentes">
+    <li><a href="https://help.twitch.tv/articles/en_US/Knowledge/video-on-demand" rel="noopener">Twitch Help: On-Demand Content on Twitch</a> (checked on December 12, 2026)</li>
+    <li><a href="https://support.google.com/youtube/answer/71673?hl=en" rel="noopener">YouTube Help: Upload videos longer than 15 minutes</a> (checked on December 12, 2026)</li>
+    <li><a href="https://support.google.com/youtube/answer/9884579?hl=en" rel="noopener">YouTube Help: Video chapters</a> (checked on December 12, 2026)</li>
+    <li><a href="https://support.google.com/youtube/answer/9057455?hl=en" rel="noopener">YouTube Help: Edit videos in YouTube Studio</a> (checked on December 12, 2026)</li>
+    <li><a href="https://help.kick.com/en/articles/7112432-kick-stream-replays-vods" rel="noopener">Kick Help: Stream replays (VODs)</a> (checked on December 12, 2026)</li>
+  </ul>
+
+  <p class="g-next">Keep reading: <a href="../edit-stream-automatically/">Edit a stream automatically</a> · <a href="../automatic-twitch-kick-clips/">Automatic Twitch and Kick clips</a> · <a href="../../what-is-vodwise/">What is Vodwise</a> · <a href="../">All guides</a></p>
+</main>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r=".6"/></symbol>
+<symbol id="i-tt" viewBox="0 0 24 24"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.2 6.2 0 1 0 5.3 6.1V8.7a7.7 7.7 0 0 0 4.5 1.4V6.9A4.5 4.5 0 0 1 16.6 2z"/></symbol>
+<symbol id="i-yt" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></symbol>
+<symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.7V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.2H7.6V13h2.7v8z"/></symbol>
+<symbol id="i-th" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M15.2 12v1.4a2.6 2.6 0 0 0 5.2 0V12a8.4 8.4 0 1 0-3.4 6.7"/></symbol>
+<symbol id="i-dc" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M20 5.5A16 16 0 0 0 16 4.3l-.5 1a14.5 14.5 0 0 0-7 0l-.5-1A16 16 0 0 0 4 5.5C1.5 9.3.8 13 1.1 16.6A16 16 0 0 0 6 19l1-1.6c-.6-.2-1.1-.5-1.6-.8l.4-.3a11.500 11.500 0 0 0 12.4 0l.4.3c-.5.3-1 .6-1.6.8l1 1.6a16 16 0 0 0 4.9-2.4c.4-4.2-.7-7.900-2.900-11.100zM8.700 14.400c-1 0-1.700-.9-1.700-2s.7-2 1.700-2 1.800.9 1.700 2c0 1.100-.7 2-1.700 2zm6.600 0c-1 0-1.700-.9-1.700-2s.7-2 1.700-2 1.700.9 1.700 2-.7 2-1.700 2z"/></symbol>
+</defs></svg>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="brand" href="../../../"><img src="../../../assets/logo.svg" alt="">Vodwise</a><p style="margin:10px 0 0;max-width:340px">Live-stream copilot and automatic editor for streamers.</p><p style="margin:10px 0 0"><a href="mailto:soporte@vodwise.com">soporte@vodwise.com</a></p><div class="fcol"><span class="follow">Follow us</span><ul class="social" aria-label="Vodwise social media"><li><a href="https://x.com/VodwiseX" rel="noopener" target="_blank" aria-label="Vodwise on X"><svg aria-hidden="true" focusable="false"><use href="#i-x"/></svg></a></li><li><a href="https://www.instagram.com/vodwise/" rel="noopener" target="_blank" aria-label="Vodwise on Instagram"><svg class="st" aria-hidden="true" focusable="false"><use href="#i-ig"/></svg></a></li><li><a href="https://www.tiktok.com/@vodwise" rel="noopener" target="_blank" aria-label="Vodwise on TikTok"><svg aria-hidden="true" focusable="false"><use href="#i-tt"/></svg></a></li><li><a href="https://www.youtube.com/@VodwiseBot" rel="noopener" target="_blank" aria-label="Vodwise on YouTube"><svg aria-hidden="true" focusable="false"><use href="#i-yt"/></svg></a></li><li><a href="https://www.facebook.com/profile.php?id=61595230036153" rel="noopener" target="_blank" aria-label="Vodwise on Facebook"><svg aria-hidden="true" focusable="false"><use href="#i-fb"/></svg></a></li><li><a href="https://www.threads.net/@vodwise" rel="noopener" target="_blank" aria-label="Vodwise on Threads"><svg class="st" aria-hidden="true" focusable="false"><use href="#i-th"/></svg></a></li></ul></div></div>
+      <div><strong style="color:var(--text)">Product</strong><br><a href="../../what-is-vodwise/">What is Vodwise</a><br><a href="../../features/">Features</a><br><a href="../../pricing/">Pricing</a><br><a href="../../compare/">Alternatives</a><br><a href="../">Guides</a><br><a href="../../help/">Help</a><br><a href="../../descargar.html">Download</a></div>
+      <div><strong style="color:var(--text)">Legal</strong><br><a href="../../../privacidad.html">Privacy policy</a><br><a href="../../../condiciones.html">Terms of service</a><br><a href="../../aviso-legal.html">Legal notice</a><br><a href="../../../devoluciones.html">Refunds</a></div>
+    </div>
+    <div class="inception"><img src="../../../assets/nvidia-inception-program-badge-rgb-for-screen.svg" width="104" height="45" alt="NVIDIA Inception Program"><p>Vodwise Labs is an NVIDIA Inception Program member.</p></div>
+    <p class="legal">Vodwise uses <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">YouTube API Services</a>: <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Twitch, Kick, YouTube, TikTok, Instagram, X, Facebook, Threads and Discord are trademarks of their respective owners; Vodwise is not affiliated with them. © 2025 NVIDIA, the NVIDIA logo, and NVIDIA Inception are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries.<br>© 2026 Vodwise Labs, S.L.U.</p>
+  </div>
+</footer>
+</body>
+</html>
